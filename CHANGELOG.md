@@ -1,5 +1,12 @@
 # Changes
 
+## 2026-12-03 repository hygiene
+
+- Add a root `.gitattributes` following the line-ending policy already documented in `espectre-collect/.gitattributes`: `.cmd` blobs stay CRLF, `.ps1` check out CRLF, and `.npz`/`.png`/`.zip` are declared binary.
+- Re-encode `capture/WiFiPresence-Start.cmd` and `live-mvp/run.cmd` to CRLF so GitHub ZIP downloads remain cmd.exe-safe.
+- Add the CI workflow badge to the README and a favicon placeholder to the four HTML pages to remove `favicon.ico` 404s.
+- No data, model, gate, or runtime behavior change; all public pilot bytes remain unchanged and the existing verification suite passes unmodified.
+
 ## 2026-11-19 continuous live detection and course evidence
 
 - Add a single start/stop switch for continuous local detection and retain durations for existing API callers.
