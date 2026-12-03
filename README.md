@@ -1,7 +1,5 @@
 # WiFiPresence
 
-[![Verify public project](https://github.com/SaMappp/WiFiPresence/actions/workflows/verify.yml/badge.svg)](https://github.com/SaMappp/WiFiPresence/actions/workflows/verify.yml)
-
 **Canonical repository: [SaMappp/WiFiPresence](https://github.com/SaMappp/WiFiPresence).** This independent repository was extracted from the personal-site project directory on 2026-11-05, preserving the three project commits and their authors. Use this repository for source, issues and future development. The existing project website remains a static introduction and preview. See the [migration record](reports/REPOSITORY-MIGRATION-2026-11-05.md).
 
 ## 2026-11-19 continuous local detection and course progress
